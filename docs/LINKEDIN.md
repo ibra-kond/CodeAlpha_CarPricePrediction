@@ -17,7 +17,7 @@ What I took away:
 
 It comes with a FastAPI service, a Streamlit app, tests, Docker files and a drift report. The data is small and old, so this is a learning project, not a pricing tool.
 
-Code: [GitHub link]
+Code: https://github.com/ibra-kond/CodeAlpha_CarPricePrediction
 
 #CodeAlpha #DataScience #MachineLearning #Python
 

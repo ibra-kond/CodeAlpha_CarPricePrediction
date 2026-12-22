@@ -6,7 +6,7 @@ behind the estimate. Built for the **CodeAlpha Data Science internship, Task 3**
 > **Educational model.** About 300 Indian listings, no later than 2018. The software is built to
 > production standards; the *model* is not fit for real pricing decisions. See [Limits](#limits).
 
-**Live demo**: _add your Streamlit link here_
+**Live demo**: https://codealphacarpriceprediction-aifu9yzevwxk9tyt8lnvdq.streamlit.app/
 
 ![Application](docs/app.png)
 
